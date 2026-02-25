@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>SwiftDrop Rider Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dashboard-body">
+
+    <script src="script.js"></script>
+    <div class="dashboard">
+
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <h2>SwiftDrop</h2>
+            <ul>
+                <li class="active">Dashboard</li>
+                <li>My Orders</li>
+                <li>Earnings</li>
+                <li>Profile</li>
+                <li onclick="Logout()">Logout</li>
+            </ul>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main">
+
+            <div class="topbar">
+                <h2>Rider Dashboard</h2>
+                <p>Welcome back, Dennis</p>
+            </div>
+
+            <!-- Stats -->
+            <div class="stats">
+                <div class="stat-card">
+                    <h3>12</h3>
+                    <p>Active Orders</p>
+                </div>
+                <div class="stat-card">
+                    <h3>45</h3>
+                    <p>Completed Today</p>
+                </div>
+                <div class="stat-card">
+                    <h3>KES 8,450</h3>
+                    <p>Today's Earnings</p>
+                </div>
+            </div>
+
+            <!-- Orders Table -->
+            <div class="orders">
+                <h3>Recent Orders</h3>
+                <table>
+                    <tr>
+                        <th>Order ID</th>
+                        <th>Pickup</th>
+                        <th>Dropoff</th>
+                        <th>Status</th>
+                    </tr>
+                    <tr>
+                        <td>#1024</td>
+                        <td>Westlands</td>
+                        <td>Kilimani</td>
+                        <td>In Transit</td>
+                    </tr>
+                    <tr>
+                        <td>#1025</td>
+                        <td>CBD</td>
+                        <td>South B</td>
+                        <td>Delivered</td>
+                    </tr>
+                    <tr>
+                        <td>#1026</td>
+                        <td>Karen</td>
+                        <td>Lavington</td>
+                        <td>Pending</td>
+                    </tr>
+                </table>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>SwiftDrop | Rider Tracking</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Leaflet Map CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+</head>
+
+<body>
+
+    <nav>
+        <h2>SwiftDrop</h2>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li>Rider</li>
+        </ul>
+    </nav>
+
+    <section class="rider-section">
+
+        <div class="rider-container">
+
+            <div class="rider-info">
+                <h2>Rider Details</h2>
+                <p><strong>Name:</strong> Dennis thuita</p>
+                <p><strong>Phone:</strong> 0758213599</p>
+                <p><strong>Bike No:</strong> Kmfv 301b</p>
+                <p><strong>Status:</strong> <span id="status">On The Way</span></p>
+                <div class="online-dot"></div>
+            </div>
+
+            <div id="map"></div>
+
+        </div>
+
+    </section>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
